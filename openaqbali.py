@@ -12,7 +12,7 @@ def fetch_measurements_bali_pagination():
         {'id': 13397858, 'param': 'um003'}
     ]
 
-    api_key = "c6375c650d0bb95242e8c2dd633602b6ff6f52bd9ebe3e226f448a1e8b078358"
+    api_key = "INSERT_API KEY_HERE"
     headers = {"X-API-Key": api_key, "Accept": "application/json"}
     
     all_data = []
